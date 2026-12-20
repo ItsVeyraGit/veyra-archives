@@ -6,4 +6,4 @@ A creative studio for organizing stories, manuscripts, characters, and fictional
 
 Try the Writing Room, capture an idea, or start a project of your own. The browser demo starts with sample projects and saves your changes on this device. You can download a copy from **Settings & backup**.
 
-[![The home screen of Veyra Archives, with its illustrated writing desk and creative rooms.](preview.png)](https://itsveyragit.github.io/veyra-archives/)
+[![The full Veyra Archives home screen, including pinned projects and recent project artwork.](studio-home.png)](https://itsveyragit.github.io/veyra-archives/)
