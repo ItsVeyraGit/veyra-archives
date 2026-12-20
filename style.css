@@ -27,7 +27,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
 .hero img { display: block; width: 100%; height: auto; }
 .hero .introduction { text-align: center; margin-inline: auto; max-width: 37rem; padding: clamp(1.8rem, 5vw, 3.75rem) 0; }
 h2, h3 { margin: 0; font-family: Georgia, serif; font-weight: normal; line-height: 1.15; }
-h2 { font-size: clamp(1.85rem, 4.2vw, 3.3rem); letter-spacing: -.025em; }
+h2 { font-size: clamp(1.85rem, 4.2vw, 3.3rem); letter-spacing: -.025em; text-wrap: balance; }
 h3 { font-size: clamp(1.2rem, 2vw, 1.55rem); color: var(--gold); }
 p { margin: .55rem 0 0; color: var(--muted); }
 .introduction p { margin: .85rem auto 0; max-width: 45ch; }
