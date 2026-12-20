@@ -1,7 +1,9 @@
 # Veyra Archives
 
-Veyra Archives is my personal creative studio for organizing stories, characters, manuscripts, and fictional worlds. The app is built with Node.js and SQLite.
+A creative studio for organizing stories, manuscripts, characters, and fictional worlds.
 
-[Visit the project showcase](https://itsveyragit.github.io/veyra-archives/)
+**[Open Veyra Archives](https://itsveyragit.github.io/veyra-archives/)**
 
-![Veyra Archives portfolio artwork featuring a manuscript, quill, and lantern.](images/veyra-archives.png)
+Try the Writing Room, capture an idea, or start a project of your own. The browser demo starts with sample projects and saves your changes on this device. You can download a copy from **Settings & backup**.
+
+[![The home screen of Veyra Archives, with its illustrated writing desk and creative rooms.](preview.png)](https://itsveyragit.github.io/veyra-archives/)

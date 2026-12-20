@@ -1,0 +1,39 @@
+name: Deploy Veyra Archives to Pages
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+      - name: Fetch the built browser demo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BROWSER_DEMO_SHA256: 78d0c7d4043b7275ef36382386d165a0050f31b1bf80e957d98a541e0379990e
+        run: |
+          gh release download browser-demo-v1 --repo "$GITHUB_REPOSITORY" --pattern veyra-archives-browser.zip
+          printf '%s  %s\n' "$BROWSER_DEMO_SHA256" veyra-archives-browser.zip | sha256sum --check
+          unzip -q veyra-archives-browser.zip -d site
+          touch site/.nojekyll
+          test -s site/index.html
+          test -s site/build/app.js
+          test -s site/build/sql-wasm.wasm
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
+        with:
+          path: site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
