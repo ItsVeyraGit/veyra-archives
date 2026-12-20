@@ -21,7 +21,7 @@ jobs:
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
       - name: Fetch the built browser demo
         env:
-          BROWSER_DEMO_SHA256: 78d0c7d4043b7275ef36382386d165a0050f31b1bf80e957d98a541e0379990e
+          BROWSER_DEMO_SHA256: 141c7ea1f5d2e4ff82b9e130d08ae575b1a974dede1357327d40bb5e4bd9fd60
         run: |
           curl --fail --location --retry 3 --output veyra-archives-browser.zip "https://github.com/${GITHUB_REPOSITORY}/releases/download/browser-demo-v1/veyra-archives-browser.zip"
           printf '%s  %s\n' "$BROWSER_DEMO_SHA256" veyra-archives-browser.zip | sha256sum --check
