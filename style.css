@@ -1,0 +1,46 @@
+:root {
+  color-scheme: dark;
+  --background: #102419;
+  --ink: #f3e5c4;
+  --muted: #c9c7aa;
+  --gold: #e7c786;
+  --rule: #596c4d;
+  font: 1rem/1.65 "Segoe UI", system-ui, sans-serif;
+  background: var(--background);
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--gold); text-underline-offset: .26em; }
+a:hover { color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+.frame { max-width: 76rem; margin-inline: auto; padding-inline: clamp(1.05rem, 5vw, 4rem); }
+
+.site-header { min-height: 4.7rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.site-header a { text-decoration: none; }
+.brand { font: 1.15rem/1.3 Georgia, serif; }
+.portfolio-link { font-size: .88rem; font-weight: 600; white-space: nowrap; }
+.portfolio-link span { padding-left: .25em; }
+
+.hero { padding-top: clamp(.6rem, 2vw, 1.6rem); border-top: 1px solid var(--rule); }
+.hero img { display: block; width: 100%; height: auto; }
+.hero .introduction { text-align: center; margin-inline: auto; max-width: 37rem; padding: clamp(1.8rem, 5vw, 3.75rem) 0; }
+h2, h3 { margin: 0; font-family: Georgia, serif; font-weight: normal; line-height: 1.15; }
+h2 { font-size: clamp(1.85rem, 4.2vw, 3.3rem); letter-spacing: -.025em; }
+h3 { font-size: clamp(1.2rem, 2vw, 1.55rem); color: var(--gold); }
+p { margin: .55rem 0 0; color: var(--muted); }
+.introduction p { margin: .85rem auto 0; max-width: 45ch; }
+
+.index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--rule); }
+.index article { padding: clamp(1.15rem, 3vw, 1.85rem); }
+.index article + article { border-inline-start: 1px solid var(--rule); }
+.site-footer { text-align: center; padding-block: 1.15rem 2rem; font-size: .9rem; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+@media (max-width: 40rem) {
+  .index { grid-template-columns: minmax(0, 1fr); }
+  .index article + article { border-inline-start: 0; border-top: 1px solid var(--rule); }
+  .site-header { min-height: 3.8rem; }
+}
